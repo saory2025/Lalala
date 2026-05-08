@@ -1,0 +1,56 @@
+export default function ConviteInterativo() {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-blue-950 via-blue-900 to-black flex items-center justify-center p-6 overflow-hidden relative">
+      <div className="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_top,_#ffd700,_transparent_25%),radial-gradient(circle_at_bottom,_#3b82f6,_transparent_35%)]"></div>
+
+      <div className="relative w-full max-w-sm rounded-[40px] border border-yellow-400/30 shadow-2xl overflow-hidden bg-[url('https://images.unsplash.com/photo-1515405295579-ba7b45403062?q=80&w=1200&auto=format&fit=crop')] bg-cover bg-center">
+        <div className="backdrop-blur-[2px] bg-black/25 min-h-[750px] flex flex-col items-center justify-center text-center px-6 py-10">
+          
+          <div className="animate-pulse text-yellow-300 text-sm tracking-[0.3em] mb-6">
+            ✨ ATIVE O SOM ✨
+          </div>
+
+          <div className="relative group cursor-pointer transition-all duration-500 hover:scale-105">
+            <div className="w-64 h-44 bg-gradient-to-br from-blue-900 to-indigo-950 rounded-2xl shadow-2xl border border-yellow-400/40 flex flex-col items-center justify-center relative overflow-hidden">
+              
+              <div className="absolute inset-0 bg-[radial-gradient(circle,_rgba(255,215,0,0.2),transparent_60%)]"></div>
+
+              <div className="absolute top-0 left-0 w-full h-1/2 bg-blue-950 rounded-t-2xl origin-top group-hover:-rotate-x-12 transition-all duration-700"></div>
+
+              <div className="w-14 h-14 rounded-full bg-yellow-500 border-4 border-yellow-200 flex items-center justify-center text-blue-950 font-bold text-xl shadow-lg z-10">
+                15
+              </div>
+
+              <p className="mt-5 text-white text-lg font-serif tracking-wide z-10 leading-6">
+                CLIQUE PARA ABRIR
+                <br />
+                O CONVITE
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-10 bg-black/40 border border-yellow-300/30 rounded-3xl p-6 backdrop-blur-md text-white shadow-xl">
+            
+            <h1 className="text-3xl font-bold text-yellow-300 mb-4 font-serif">
+              Yasmin
+            </h1>
+
+            <p className="text-lg leading-8">
+              Você está convidado para uma noite inesquecível ✨
+            </p>
+
+            <div className="mt-6 space-y-3 text-base">
+              <p>📅 Data: 09 de julho</p>
+              <p>📍 Local: Interpol</p>
+            </div>
+
+            <button className="mt-8 px-6 py-3 rounded-full bg-yellow-400 text-blue-950 font-bold hover:scale-105 transition-all duration-300 shadow-lg">
+              Confirmar Presença
+            </button>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
